@@ -1,0 +1,15 @@
+{
+  "name": "@vault-bridge/cli",
+  "version": "1.0.0",
+  "description": "Bridge agent-vault with Bitwarden Secrets Manager",
+  "type": "module",
+  "bin": {
+    "vault-bridge": "./src/index.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
+  }
+}
